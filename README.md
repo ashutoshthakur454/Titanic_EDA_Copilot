@@ -119,4 +119,4 @@ This notebook demonstrates a complete workflow for the Titanic dataset, includin
 
 **Feel free to use and modify this notebook for your own Titanic analysis!**
 
-This change is done in readme in the feature 1 branch
+Complete EDA + Modelling
